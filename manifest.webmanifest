@@ -1,0 +1,10 @@
+{
+  "name": "Retail Shelf Intelligence",
+  "short_name": "Retail Intel",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#102a43",
+  "description": "Retail execution workspace preview",
+  "icons": []
+}
